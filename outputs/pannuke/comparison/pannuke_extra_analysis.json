@@ -1,0 +1,599 @@
+{
+  "per_organ": {
+    "Breast": {
+      "sota": {
+        "dice": 0.773367,
+        "iou": 0.631439,
+        "precision": 0.883038,
+        "recall": 0.6917,
+        "aji": 0.612908,
+        "pq": 0.608559,
+        "dq": 0.780465,
+        "sq": 0.779845
+      },
+      "amg": {
+        "dice": 0.597734,
+        "iou": 0.427624,
+        "precision": 0.480062,
+        "recall": 0.80495,
+        "aji": 0.327206,
+        "pq": 0.310594,
+        "dq": 0.413678,
+        "sq": 0.752798
+      },
+      "ours": {
+        "dice": 0.832098,
+        "iou": 0.712633,
+        "precision": 0.829321,
+        "recall": 0.843772,
+        "aji": 0.623756,
+        "pq": 0.593519,
+        "dq": 0.776211,
+        "sq": 0.765265
+      },
+      "delta_dice": 0.058731,
+      "delta_aji": 0.010848,
+      "delta_pq": -0.01504,
+      "delta_recall": 0.152072,
+      "delta_precision": -0.053717,
+      "dice_wins": 5,
+      "aji_wins": 4,
+      "pq_wins": 1
+    },
+    "Colon": {
+      "sota": {
+        "dice": 0.745267,
+        "iou": 0.596634,
+        "precision": 0.917974,
+        "recall": 0.632691,
+        "aji": 0.580838,
+        "pq": 0.600111,
+        "dq": 0.751672,
+        "sq": 0.799001
+      },
+      "amg": {
+        "dice": 0.580314,
+        "iou": 0.410526,
+        "precision": 0.537671,
+        "recall": 0.673923,
+        "aji": 0.354012,
+        "pq": 0.333252,
+        "dq": 0.427628,
+        "sq": 0.77649
+      },
+      "ours": {
+        "dice": 0.756,
+        "iou": 0.610425,
+        "precision": 0.790495,
+        "recall": 0.734284,
+        "aji": 0.575355,
+        "pq": 0.530188,
+        "dq": 0.673058,
+        "sq": 0.787831
+      },
+      "delta_dice": 0.010733,
+      "delta_aji": -0.005483,
+      "delta_pq": -0.069923,
+      "delta_recall": 0.101593,
+      "delta_precision": -0.127479,
+      "dice_wins": 3,
+      "aji_wins": 3,
+      "pq_wins": 0
+    },
+    "Kidney": {
+      "sota": {
+        "dice": 0.782588,
+        "iou": 0.64732,
+        "precision": 0.891803,
+        "recall": 0.703379,
+        "aji": 0.606851,
+        "pq": 0.618588,
+        "dq": 0.751996,
+        "sq": 0.821841
+      },
+      "amg": {
+        "dice": 0.446137,
+        "iou": 0.294707,
+        "precision": 0.327355,
+        "recall": 0.809435,
+        "aji": 0.192508,
+        "pq": 0.296976,
+        "dq": 0.377893,
+        "sq": 0.782591
+      },
+      "ours": {
+        "dice": 0.840863,
+        "iou": 0.726907,
+        "precision": 0.867198,
+        "recall": 0.822756,
+        "aji": 0.650363,
+        "pq": 0.648474,
+        "dq": 0.788364,
+        "sq": 0.822775
+      },
+      "delta_dice": 0.058275,
+      "delta_aji": 0.043512,
+      "delta_pq": 0.029886,
+      "delta_recall": 0.119377,
+      "delta_precision": -0.024605,
+      "dice_wins": 5,
+      "aji_wins": 4,
+      "pq_wins": 4
+    },
+    "Liver": {
+      "sota": {
+        "dice": 0.793577,
+        "iou": 0.658062,
+        "precision": 0.908848,
+        "recall": 0.704546,
+        "aji": 0.636432,
+        "pq": 0.630668,
+        "dq": 0.790633,
+        "sq": 0.799621
+      },
+      "amg": {
+        "dice": 0.72706,
+        "iou": 0.573849,
+        "precision": 0.639738,
+        "recall": 0.846487,
+        "aji": 0.44905,
+        "pq": 0.417385,
+        "dq": 0.527996,
+        "sq": 0.792761
+      },
+      "ours": {
+        "dice": 0.847269,
+        "iou": 0.735677,
+        "precision": 0.854974,
+        "recall": 0.841454,
+        "aji": 0.679503,
+        "pq": 0.645428,
+        "dq": 0.803971,
+        "sq": 0.803072
+      },
+      "delta_dice": 0.053692,
+      "delta_aji": 0.043071,
+      "delta_pq": 0.01476,
+      "delta_recall": 0.136908,
+      "delta_precision": -0.053874,
+      "dice_wins": 5,
+      "aji_wins": 4,
+      "pq_wins": 4
+    },
+    "Lung": {
+      "sota": {
+        "dice": 0.730064,
+        "iou": 0.581973,
+        "precision": 0.865257,
+        "recall": 0.633226,
+        "aji": 0.555528,
+        "pq": 0.568615,
+        "dq": 0.701026,
+        "sq": 0.808138
+      },
+      "amg": {
+        "dice": 0.614062,
+        "iou": 0.461739,
+        "precision": 0.615524,
+        "recall": 0.634908,
+        "aji": 0.351954,
+        "pq": 0.403174,
+        "dq": 0.508539,
+        "sq": 0.80314
+      },
+      "ours": {
+        "dice": 0.795596,
+        "iou": 0.661753,
+        "precision": 0.819874,
+        "recall": 0.781618,
+        "aji": 0.613912,
+        "pq": 0.587062,
+        "dq": 0.736186,
+        "sq": 0.79611
+      },
+      "delta_dice": 0.065532,
+      "delta_aji": 0.058384,
+      "delta_pq": 0.018447,
+      "delta_recall": 0.148392,
+      "delta_precision": -0.045383,
+      "dice_wins": 5,
+      "aji_wins": 5,
+      "pq_wins": 3
+    },
+    "Pancreatic": {
+      "sota": {
+        "dice": 0.711295,
+        "iou": 0.56075,
+        "precision": 0.90139,
+        "recall": 0.593195,
+        "aji": 0.526372,
+        "pq": 0.586631,
+        "dq": 0.712315,
+        "sq": 0.825254
+      },
+      "amg": {
+        "dice": 0.526055,
+        "iou": 0.371184,
+        "precision": 0.489048,
+        "recall": 0.587565,
+        "aji": 0.216247,
+        "pq": 0.27103,
+        "dq": 0.347037,
+        "sq": 0.793349
+      },
+      "ours": {
+        "dice": 0.765254,
+        "iou": 0.626784,
+        "precision": 0.773248,
+        "recall": 0.765779,
+        "aji": 0.512332,
+        "pq": 0.580779,
+        "dq": 0.72954,
+        "sq": 0.793519
+      },
+      "delta_dice": 0.053959,
+      "delta_aji": -0.01404,
+      "delta_pq": -0.005852,
+      "delta_recall": 0.172584,
+      "delta_precision": -0.128142,
+      "dice_wins": 5,
+      "aji_wins": 3,
+      "pq_wins": 3
+    },
+    "Prostate": {
+      "sota": {
+        "dice": 0.802795,
+        "iou": 0.671251,
+        "precision": 0.936301,
+        "recall": 0.703971,
+        "aji": 0.612691,
+        "pq": 0.635018,
+        "dq": 0.767816,
+        "sq": 0.826785
+      },
+      "amg": {
+        "dice": 0.583526,
+        "iou": 0.415938,
+        "precision": 0.642036,
+        "recall": 0.541955,
+        "aji": 0.327438,
+        "pq": 0.333838,
+        "dq": 0.462871,
+        "sq": 0.721948
+      },
+      "ours": {
+        "dice": 0.835741,
+        "iou": 0.718475,
+        "precision": 0.899306,
+        "recall": 0.781001,
+        "aji": 0.657345,
+        "pq": 0.594944,
+        "dq": 0.728757,
+        "sq": 0.816248
+      },
+      "delta_dice": 0.032946,
+      "delta_aji": 0.044654,
+      "delta_pq": -0.040074,
+      "delta_recall": 0.07703,
+      "delta_precision": -0.036995,
+      "dice_wins": 5,
+      "aji_wins": 5,
+      "pq_wins": 0
+    },
+    "Stomach": {
+      "sota": {
+        "dice": 0.870889,
+        "iou": 0.771797,
+        "precision": 0.906289,
+        "recall": 0.838404,
+        "aji": 0.729399,
+        "pq": 0.728354,
+        "dq": 0.850912,
+        "sq": 0.855969
+      },
+      "amg": {
+        "dice": 0.806093,
+        "iou": 0.676631,
+        "precision": 0.715919,
+        "recall": 0.924737,
+        "aji": 0.257451,
+        "pq": 0.44192,
+        "dq": 0.532361,
+        "sq": 0.82755
+      },
+      "ours": {
+        "dice": 0.892885,
+        "iou": 0.807152,
+        "precision": 0.888684,
+        "recall": 0.8975,
+        "aji": 0.765501,
+        "pq": 0.754813,
+        "dq": 0.886361,
+        "sq": 0.851511
+      },
+      "delta_dice": 0.021996,
+      "delta_aji": 0.036102,
+      "delta_pq": 0.026459,
+      "delta_recall": 0.059096,
+      "delta_precision": -0.017605,
+      "dice_wins": 5,
+      "aji_wins": 5,
+      "pq_wins": 4
+    }
+  },
+  "overall_distribution": {
+    "sota": {
+      "dice": {
+        "mean": 0.77623,
+        "std": 0.074084,
+        "min": 0.518832,
+        "max": 0.885458
+      },
+      "iou": {
+        "mean": 0.639903,
+        "std": 0.093056,
+        "min": 0.350286,
+        "max": 0.794459
+      },
+      "precision": {
+        "mean": 0.901363,
+        "std": 0.047172,
+        "min": 0.768881,
+        "max": 0.98646
+      },
+      "recall": {
+        "mean": 0.687639,
+        "std": 0.099985,
+        "min": 0.382497,
+        "max": 0.870795
+      },
+      "aji": {
+        "mean": 0.607627,
+        "std": 0.091055,
+        "min": 0.350286,
+        "max": 0.749685
+      },
+      "pq": {
+        "mean": 0.622068,
+        "std": 0.076055,
+        "min": 0.373952,
+        "max": 0.745949
+      },
+      "dq": {
+        "mean": 0.763354,
+        "std": 0.084978,
+        "min": 0.466667,
+        "max": 0.86631
+      },
+      "sq": {
+        "mean": 0.814557,
+        "std": 0.032376,
+        "min": 0.74485,
+        "max": 0.865917
+      }
+    },
+    "amg": {
+      "dice": {
+        "mean": 0.610123,
+        "std": 0.143571,
+        "min": 0.246451,
+        "max": 0.850826
+      },
+      "iou": {
+        "mean": 0.454025,
+        "std": 0.146848,
+        "min": 0.140544,
+        "max": 0.74038
+      },
+      "precision": {
+        "mean": 0.555919,
+        "std": 0.156036,
+        "min": 0.145453,
+        "max": 0.800121
+      },
+      "recall": {
+        "mean": 0.727995,
+        "std": 0.169927,
+        "min": 0.240274,
+        "max": 0.956535
+      },
+      "aji": {
+        "mean": 0.309483,
+        "std": 0.112472,
+        "min": 0.068121,
+        "max": 0.556303
+      },
+      "pq": {
+        "mean": 0.351021,
+        "std": 0.1141,
+        "min": 0.097907,
+        "max": 0.555814
+      },
+      "dq": {
+        "mean": 0.44975,
+        "std": 0.145057,
+        "min": 0.112676,
+        "max": 0.71875
+      },
+      "sq": {
+        "mean": 0.781328,
+        "std": 0.043744,
+        "min": 0.687757,
+        "max": 0.868922
+      }
+    },
+    "ours": {
+      "dice": {
+        "mean": 0.820713,
+        "std": 0.05947,
+        "min": 0.595344,
+        "max": 0.90885
+      },
+      "iou": {
+        "mean": 0.699976,
+        "std": 0.080333,
+        "min": 0.423837,
+        "max": 0.832929
+      },
+      "precision": {
+        "mean": 0.840388,
+        "std": 0.074477,
+        "min": 0.618999,
+        "max": 0.973292
+      },
+      "recall": {
+        "mean": 0.80852,
+        "std": 0.080729,
+        "min": 0.526375,
+        "max": 0.925052
+      },
+      "aji": {
+        "mean": 0.634759,
+        "std": 0.099697,
+        "min": 0.394615,
+        "max": 0.786328
+      },
+      "pq": {
+        "mean": 0.616901,
+        "std": 0.087208,
+        "min": 0.419023,
+        "max": 0.796875
+      },
+      "dq": {
+        "mean": 0.765306,
+        "std": 0.091063,
+        "min": 0.55814,
+        "max": 0.928962
+      },
+      "sq": {
+        "mean": 0.804541,
+        "std": 0.035022,
+        "min": 0.734185,
+        "max": 0.86305
+      }
+    }
+  },
+  "dice_losses": [
+    {
+      "sample": "PanNuke_Colon_0709",
+      "organ": "Colon",
+      "sota_dice": 0.766112,
+      "ours_dice": 0.668992,
+      "delta": -0.097121,
+      "delta_recall": 0.037013,
+      "delta_precision": -0.240925
+    },
+    {
+      "sample": "PanNuke_Colon_0714",
+      "organ": "Colon",
+      "sota_dice": 0.806659,
+      "ours_dice": 0.805981,
+      "delta": -0.000678,
+      "delta_recall": 0.122881,
+      "delta_precision": -0.145386
+    }
+  ],
+  "aji_losses": [
+    {
+      "sample": "PanNuke_Breast_0039",
+      "organ": "Breast",
+      "sota_aji": 0.597211,
+      "ours_aji": 0.518284,
+      "delta": -0.078927,
+      "sota_pq": 0.601678,
+      "ours_pq": 0.593597
+    },
+    {
+      "sample": "PanNuke_Colon_0709",
+      "organ": "Colon",
+      "sota_aji": 0.620893,
+      "ours_aji": 0.501181,
+      "delta": -0.119712,
+      "sota_pq": 0.628836,
+      "ours_pq": 0.505268
+    },
+    {
+      "sample": "PanNuke_Colon_0714",
+      "organ": "Colon",
+      "sota_aji": 0.669497,
+      "ours_aji": 0.60847,
+      "delta": -0.061028,
+      "sota_pq": 0.615122,
+      "ours_pq": 0.552808
+    },
+    {
+      "sample": "PanNuke_Kidney_0845",
+      "organ": "Kidney",
+      "sota_aji": 0.480615,
+      "ours_aji": 0.439243,
+      "delta": -0.041372,
+      "sota_pq": 0.543761,
+      "ours_pq": 0.551501
+    },
+    {
+      "sample": "PanNuke_Pancreatic_1205",
+      "organ": "Pancreatic",
+      "sota_aji": 0.584124,
+      "ours_aji": 0.412094,
+      "delta": -0.17203,
+      "sota_pq": 0.659464,
+      "ours_pq": 0.695403
+    },
+    {
+      "sample": "PanNuke_Pancreatic_1206",
+      "organ": "Pancreatic",
+      "sota_aji": 0.669119,
+      "ours_aji": 0.625849,
+      "delta": -0.04327,
+      "sota_pq": 0.66199,
+      "ours_pq": 0.66679
+    },
+    {
+      "sample": "PanNuke_Liver_2164",
+      "organ": "Liver",
+      "sota_aji": 0.657173,
+      "ours_aji": 0.632706,
+      "delta": -0.024467,
+      "sota_pq": 0.617496,
+      "ours_pq": 0.578796
+    }
+  ],
+  "best_worst": {
+    "sota": {
+      "dice_max": "PanNuke_Stomach_0892",
+      "dice_max_val": 0.885458,
+      "dice_min": "PanNuke_Pancreatic_1211",
+      "dice_min_val": 0.518832,
+      "aji_max": "PanNuke_Stomach_0891",
+      "aji_max_val": 0.749685,
+      "aji_min": "PanNuke_Pancreatic_1211",
+      "aji_min_val": 0.350286
+    },
+    "amg": {
+      "dice_max": "PanNuke_Stomach_0893",
+      "dice_max_val": 0.850826,
+      "dice_min": "PanNuke_Kidney_0845",
+      "dice_min_val": 0.246451,
+      "aji_max": "PanNuke_Liver_2167",
+      "aji_max_val": 0.556303,
+      "aji_min": "PanNuke_Kidney_0845",
+      "aji_min_val": 0.068121
+    },
+    "ours": {
+      "dice_max": "PanNuke_Stomach_0893",
+      "dice_max_val": 0.90885,
+      "dice_min": "PanNuke_Pancreatic_1211",
+      "dice_min_val": 0.595344,
+      "aji_max": "PanNuke_Stomach_0891",
+      "aji_max_val": 0.786328,
+      "aji_min": "PanNuke_Pancreatic_1211",
+      "aji_min_val": 0.394615
+    }
+  },
+  "image_dims": [
+    [
+      256,
+      256
+    ]
+  ]
+}

@@ -1,0 +1,34 @@
+[
+  {
+    "id": "A0",
+    "name": "SAM-AMG (Zero-shot)",
+    "dice": 0.364917,
+    "iou": 0.225329,
+    "precision": 0.459281,
+    "recall": 0.315044
+  },
+  {
+    "id": "A1",
+    "name": "H&E Deconv + Otsu (No DL)",
+    "dice": 0.758134,
+    "iou": 0.614144,
+    "precision": 0.734311,
+    "recall": 0.793186
+  },
+  {
+    "id": "A2",
+    "name": "StarDist SOTA (2D_versatile_he)",
+    "dice": 0.805102,
+    "iou": 0.675463,
+    "precision": 0.851798,
+    "recall": 0.767957
+  },
+  {
+    "id": "A3",
+    "name": "Our SAM-Hybrid (StarDist+H&E+SAM)",
+    "dice": 0.815928,
+    "iou": 0.690076,
+    "precision": 0.807252,
+    "recall": 0.827569
+  }
+]

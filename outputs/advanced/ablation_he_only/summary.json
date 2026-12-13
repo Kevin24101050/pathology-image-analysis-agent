@@ -1,0 +1,10 @@
+{
+  "method": "Classical H&E Deconvolution + Otsu (No DL)",
+  "num_samples": 14,
+  "dice": 0.758134,
+  "iou": 0.614144,
+  "precision": 0.734311,
+  "recall": 0.793186,
+  "accuracy": 0.891234,
+  "avg_elapsed_sec": 0.1357
+}

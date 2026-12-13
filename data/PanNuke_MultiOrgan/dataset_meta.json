@@ -1,0 +1,21 @@
+{
+  "source": "RationAI/PanNuke (fold3)",
+  "num_samples": 40,
+  "organs": {
+    "Breast": 5,
+    "Colon": 5,
+    "Lung": 5,
+    "Kidney": 5,
+    "Prostate": 5,
+    "Stomach": 5,
+    "Pancreatic": 5,
+    "Liver": 5
+  },
+  "total_gt_nuclei": 1636,
+  "category_distribution": {
+    "Neoplastic": 534,
+    "Inflammatory": 664,
+    "Connective": 320,
+    "Epithelial": 118
+  }
+}

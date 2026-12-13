@@ -1,0 +1,46 @@
+{
+  "method": "StarDist (2D_versatile_he)",
+  "num_samples": 14,
+  "dice": {
+    "mean": 0.805102,
+    "std": 0.038346,
+    "min": 0.713573,
+    "max": 0.854726
+  },
+  "iou": {
+    "mean": 0.675463,
+    "std": 0.052402,
+    "min": 0.554693,
+    "max": 0.746307
+  },
+  "precision": {
+    "mean": 0.851798,
+    "std": 0.037174,
+    "min": 0.795354,
+    "max": 0.907165
+  },
+  "recall": {
+    "mean": 0.767957,
+    "std": 0.069462,
+    "min": 0.598076,
+    "max": 0.887248
+  },
+  "accuracy": {
+    "mean": 0.921141,
+    "std": 0.021903,
+    "min": 0.868509,
+    "max": 0.951836
+  },
+  "avg_nuclei_count": 448.29,
+  "avg_elapsed_sec": 0.717,
+  "best_sample": {
+    "sample": "TCGA-ZF-A9R5-01A-01-TS1",
+    "dice": 0.854726,
+    "iou": 0.746307
+  },
+  "worst_sample": {
+    "sample": "TCGA-AC-A2FO-01A-01-TS1",
+    "dice": 0.713573,
+    "iou": 0.554693
+  }
+}

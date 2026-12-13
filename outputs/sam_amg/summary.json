@@ -1,0 +1,46 @@
+{
+  "method": "SAM-AMG Baseline (ViT-B)",
+  "num_samples": 14,
+  "dice": {
+    "mean": 0.364917,
+    "std": 0.067624,
+    "min": 0.273377,
+    "max": 0.498321
+  },
+  "iou": {
+    "mean": 0.225329,
+    "std": 0.052023,
+    "min": 0.158331,
+    "max": 0.331842
+  },
+  "precision": {
+    "mean": 0.459281,
+    "std": 0.092183,
+    "min": 0.322857,
+    "max": 0.682612
+  },
+  "recall": {
+    "mean": 0.315044,
+    "std": 0.084441,
+    "min": 0.199287,
+    "max": 0.499144
+  },
+  "accuracy": {
+    "mean": 0.769883,
+    "std": 0.051729,
+    "min": 0.70966,
+    "max": 0.888612
+  },
+  "avg_nuclei_count": 128.43,
+  "avg_elapsed_sec": 6.02,
+  "best_sample": {
+    "sample": "TCGA-FG-A4MU-01B-01-TS1",
+    "dice": 0.498321,
+    "iou": 0.331842
+  },
+  "worst_sample": {
+    "sample": "TCGA-EJ-A46H-01A-03-TSC",
+    "dice": 0.273377,
+    "iou": 0.158331
+  }
+}

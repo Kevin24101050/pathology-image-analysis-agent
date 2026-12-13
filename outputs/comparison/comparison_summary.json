@@ -1,0 +1,34 @@
+{
+  "num_samples": 14,
+  "sota_stardist": {
+    "dice": 0.805102,
+    "iou": 0.675463,
+    "precision": 0.851798,
+    "recall": 0.767957,
+    "accuracy": 0.921141,
+    "avg_elapsed_sec": 0.717
+  },
+  "sam_amg_baseline": {
+    "dice": 0.364917,
+    "iou": 0.225329,
+    "precision": 0.459281,
+    "recall": 0.315044,
+    "accuracy": 0.769883,
+    "avg_elapsed_sec": 6.02
+  },
+  "sam_ours_hybrid": {
+    "dice": 0.815928,
+    "iou": 0.690076,
+    "precision": 0.807252,
+    "recall": 0.827569,
+    "accuracy": 0.920177,
+    "avg_elapsed_sec": 1.921
+  },
+  "ours_vs_sota_delta": {
+    "dice": 0.010826,
+    "iou": 0.014613,
+    "precision": -0.044546,
+    "recall": 0.059612,
+    "wins_count": 10
+  }
+}

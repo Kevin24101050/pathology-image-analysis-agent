@@ -1,0 +1,46 @@
+{
+  "method": "Our SAM-Hybrid (H&E + Prompted SAM)",
+  "num_samples": 14,
+  "dice": {
+    "mean": 0.815928,
+    "std": 0.028806,
+    "min": 0.752428,
+    "max": 0.857382
+  },
+  "iou": {
+    "mean": 0.690076,
+    "std": 0.040688,
+    "min": 0.603114,
+    "max": 0.750366
+  },
+  "precision": {
+    "mean": 0.807252,
+    "std": 0.037682,
+    "min": 0.75267,
+    "max": 0.891043
+  },
+  "recall": {
+    "mean": 0.827569,
+    "std": 0.048905,
+    "min": 0.695811,
+    "max": 0.910092
+  },
+  "accuracy": {
+    "mean": 0.920177,
+    "std": 0.021363,
+    "min": 0.874602,
+    "max": 0.957988
+  },
+  "avg_nuclei_count": 472.86,
+  "avg_elapsed_sec": 1.921,
+  "best_sample": {
+    "sample": "TCGA-ZF-A9R5-01A-01-TS1",
+    "dice": 0.857382,
+    "iou": 0.750366
+  },
+  "worst_sample": {
+    "sample": "TCGA-AC-A2FO-01A-01-TS1",
+    "dice": 0.752428,
+    "iou": 0.603114
+  }
+}

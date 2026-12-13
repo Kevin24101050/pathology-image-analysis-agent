@@ -1,0 +1,30 @@
+{
+  "num_slides": 14,
+  "mean_nuclei_count": 529.9,
+  "mean_area_px": 424.41,
+  "mean_circularity": 0.7867,
+  "mean_nnd_px": 27.96,
+  "mean_clark_evans_r": 1.2569,
+  "densest_slide": {
+    "sample": "TCGA-44-2665-01B-06-BS6",
+    "nuclei_count": 803,
+    "nnd_px": 23.57
+  },
+  "sparsest_slide": {
+    "sample": "TCGA-HT-8564-01Z-00-DX1",
+    "nuclei_count": 260,
+    "nnd_px": 35.44
+  },
+  "largest_nuclei_slide": {
+    "sample": "TCGA-AO-A0J2-01A-01-BSA",
+    "mean_area_px": 587.64
+  },
+  "most_clustered_slide": {
+    "sample": "TCGA-HC-7209-01A-01-TS1",
+    "clark_evans_r": 1.106
+  },
+  "most_dispersed_slide": {
+    "sample": "TCGA-ZF-A9R5-01A-01-TS1",
+    "clark_evans_r": 1.3519
+  }
+}

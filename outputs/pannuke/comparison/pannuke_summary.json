@@ -1,0 +1,116 @@
+{
+  "dataset": "PanNuke Multi-Organ (fold3, 8 organs x 5 samples = 40 images)",
+  "num_samples": 40,
+  "sota_stardist": {
+    "dice": 0.77623,
+    "iou": 0.639904,
+    "precision": 0.901361,
+    "recall": 0.68764,
+    "aji": 0.607627,
+    "pq": 0.622068
+  },
+  "sam_amg_baseline": {
+    "dice": 0.610123,
+    "aji": 0.309483,
+    "pq": 0.351021
+  },
+  "sam_ours_hybrid": {
+    "dice": 0.820714,
+    "iou": 0.699976,
+    "precision": 0.840387,
+    "recall": 0.80852,
+    "aji": 0.634758,
+    "pq": 0.616901
+  },
+  "ours_vs_sota_delta": {
+    "dice": 0.044484,
+    "iou": 0.060072,
+    "recall": 0.12088,
+    "aji": 0.027131,
+    "pq": -0.005167,
+    "dice_wins": 38,
+    "aji_wins": 33
+  },
+  "per_organ": {
+    "Breast": {
+      "sota_dice": 0.7734,
+      "amg_dice": 0.5977,
+      "ours_dice": 0.8321,
+      "delta_dice": 0.0587,
+      "sota_aji": 0.6129,
+      "ours_aji": 0.6238,
+      "sota_pq": 0.6086,
+      "ours_pq": 0.5935
+    },
+    "Colon": {
+      "sota_dice": 0.7453,
+      "amg_dice": 0.5803,
+      "ours_dice": 0.756,
+      "delta_dice": 0.0107,
+      "sota_aji": 0.5808,
+      "ours_aji": 0.5754,
+      "sota_pq": 0.6001,
+      "ours_pq": 0.5302
+    },
+    "Kidney": {
+      "sota_dice": 0.7826,
+      "amg_dice": 0.4461,
+      "ours_dice": 0.8409,
+      "delta_dice": 0.0583,
+      "sota_aji": 0.6068,
+      "ours_aji": 0.6504,
+      "sota_pq": 0.6186,
+      "ours_pq": 0.6485
+    },
+    "Liver": {
+      "sota_dice": 0.7936,
+      "amg_dice": 0.7271,
+      "ours_dice": 0.8473,
+      "delta_dice": 0.0537,
+      "sota_aji": 0.6364,
+      "ours_aji": 0.6795,
+      "sota_pq": 0.6307,
+      "ours_pq": 0.6454
+    },
+    "Lung": {
+      "sota_dice": 0.7301,
+      "amg_dice": 0.6141,
+      "ours_dice": 0.7956,
+      "delta_dice": 0.0655,
+      "sota_aji": 0.5555,
+      "ours_aji": 0.6139,
+      "sota_pq": 0.5686,
+      "ours_pq": 0.5871
+    },
+    "Pancreatic": {
+      "sota_dice": 0.7113,
+      "amg_dice": 0.5261,
+      "ours_dice": 0.7653,
+      "delta_dice": 0.054,
+      "sota_aji": 0.5264,
+      "ours_aji": 0.5123,
+      "sota_pq": 0.5866,
+      "ours_pq": 0.5808
+    },
+    "Prostate": {
+      "sota_dice": 0.8028,
+      "amg_dice": 0.5835,
+      "ours_dice": 0.8357,
+      "delta_dice": 0.0329,
+      "sota_aji": 0.6127,
+      "ours_aji": 0.6573,
+      "sota_pq": 0.635,
+      "ours_pq": 0.5949
+    },
+    "Stomach": {
+      "sota_dice": 0.8709,
+      "amg_dice": 0.8061,
+      "ours_dice": 0.8929,
+      "delta_dice": 0.022,
+      "sota_aji": 0.7294,
+      "ours_aji": 0.7655,
+      "sota_pq": 0.7284,
+      "ours_pq": 0.7548
+    }
+  }
+}

@@ -1,0 +1,7 @@
+# Install PyTorch matching your CUDA version first, e.g.:
+# pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
+segment-anything==1.0
+opencv-python
+matplotlib
+pillow
+numpy<2
